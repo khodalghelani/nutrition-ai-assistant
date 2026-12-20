@@ -1,0 +1,32 @@
+# Environment secrets
+.env
+.env.local
+chatkit/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local application state
+.chainlit/
+.chroma/
+*.db
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Node.js
+node_modules/
+.next/
+npm-debug.log*
+
+# Build and editor output
+build/
+dist/
+.cache/
+.vscode/
+.DS_Store

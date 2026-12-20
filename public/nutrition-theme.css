@@ -1,0 +1,130 @@
+:root {
+  --nutrition-green: #22c55e;
+  --nutrition-green-dark: #15803d;
+  --nutrition-green-light: #dcfce7;
+
+  /* Chainlit primary design tokens */
+  --primary: 142 76% 36% !important;
+  --ring: 142 69% 58% !important;
+  --sidebar-primary: 142 76% 36% !important;
+}
+
+/* Send and primary action controls */
+button,
+button[type="submit"] {
+  --tw-bg-opacity: 1;
+}
+
+button.bg-primary,
+button.bg-red-500,
+button.bg-destructive,
+button[type="submit"] {
+  background-color: var(--nutrition-green) !important;
+  border-color: var(--nutrition-green) !important;
+  color: #ffffff !important;
+  border-radius: 9999px !important;
+}
+
+button.bg-primary:hover,
+button.bg-red-500:hover,
+button.bg-destructive:hover,
+button[type="submit"]:hover {
+  background-color: var(--nutrition-green-dark) !important;
+  border-color: var(--nutrition-green-dark) !important;
+}
+
+/* Chainlit send arrow — commonly rendered as the last button in the composer */
+form button:last-child,
+[data-testid="chat-input"] button:last-child,
+[class*="composer"] button:last-child,
+button[aria-label*="send" i],
+button[aria-label*="send message" i],
+button[title*="send" i] {
+  background: var(--nutrition-green) !important;
+  background-color: var(--nutrition-green) !important;
+  border: 2px solid var(--nutrition-green) !important;
+  border-radius: 9999px !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px rgba(34, 197, 94, 0.28) !important;
+}
+
+form button:last-child:hover,
+[data-testid="chat-input"] button:last-child:hover,
+[class*="composer"] button:last-child:hover,
+button[aria-label*="send" i]:hover,
+button[title*="send" i]:hover {
+  background: var(--nutrition-green-dark) !important;
+  background-color: var(--nutrition-green-dark) !important;
+  border-color: var(--nutrition-green-dark) !important;
+}
+
+/* Profile/avatar circle in the top-right */
+header button.rounded-full,
+button.rounded-full.bg-primary,
+button.rounded-full.bg-red-500,
+button.rounded-full.bg-destructive,
+button.rounded-full[class*="avatar" i],
+[class*="avatar" i] button.rounded-full,
+[data-testid*="user" i] button,
+[data-testid*="profile" i] button {
+  background: var(--nutrition-green) !important;
+  background-color: var(--nutrition-green) !important;
+  border: 2px solid #86efac !important;
+  border-radius: 9999px !important;
+  color: #ffffff !important;
+}
+
+header button.rounded-full:hover,
+button.rounded-full.bg-primary:hover,
+button.rounded-full.bg-red-500:hover {
+  background: var(--nutrition-green-dark) !important;
+  background-color: var(--nutrition-green-dark) !important;
+}
+
+/* Primary links and accents */
+.bg-primary,
+.text-primary,
+.border-primary {
+  --tw-bg-opacity: 1 !important;
+  background-color: hsl(var(--primary)) !important;
+  border-color: hsl(var(--primary)) !important;
+  color: hsl(var(--primary-foreground, 0 0% 100%)) !important;
+}
+
+/* Branded app title and description in the top header */
+body::before {
+  content: "Nutrition AI Assistant";
+  position: fixed;
+  z-index: 1001;
+  top: 9px;
+  left: 64px;
+  color: #14532d;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 18px;
+  pointer-events: none;
+}
+
+body::after {
+  content: "Estimate calories, compare foods, and plan balanced meals";
+  position: fixed;
+  z-index: 1001;
+  top: 29px;
+  left: 64px;
+  max-width: 520px;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 15px;
+  pointer-events: none;
+}
+
+@media (max-width: 720px) {
+  body::after {
+    display: none;
+  }
+
+  body::before {
+    top: 18px;
+  }
+}

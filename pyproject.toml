@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nutrition-ai-assistant"
+version = "1.0.0"
+description = "A local RAG-powered nutrition assistant built with OpenAI Agents SDK and Chainlit"
+requires-python = ">=3.13"
+dependencies = [
+  "chainlit==2.8.0",
+  "chromadb==1.0.21",
+  "openai==1.107.3",
+  "openai-agents==0.3.0",
+  "python-dotenv==1.1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "ruff==0.12.12"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"

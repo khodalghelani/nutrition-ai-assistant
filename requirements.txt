@@ -1,0 +1,5 @@
+chainlit==2.8.0
+chromadb==1.0.21
+openai==1.107.3
+openai-agents==0.3.0
+python-dotenv==1.1.1

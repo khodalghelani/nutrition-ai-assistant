@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Nutrition Assistant">
+  <rect width="128" height="128" rx="28" fill="#0f172a"/>
+  <circle cx="64" cy="64" r="42" fill="#dff5ea"/>
+  <path d="M64 92C48 82 42 69 46 55c4-14 18-21 32-15 12 5 17 18 12 30-5 12-15 18-26 22Z" fill="#22a06b"/>
+  <path d="M64 78c-2-18 7-31 23-38" fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 60c12-1 19-8 22-18-13 0-21 6-22 18ZM61 70c-12-1-19-7-23-16 12-1 20 5 23 16Z" fill="#8fd6ad"/>
+</svg>
